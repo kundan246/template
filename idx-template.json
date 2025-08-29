@@ -1,0 +1,6 @@
+{
+  "name": "Next.js (App Router) + Firebase Studio + Nix",
+  "description": "Next.js starter pre-wired for Firebase Studio with a reproducible Nix workspace and Firebase Hosting frameworks.",
+  "icon": "https://www.gstatic.com/images/branding/productlogos/studio/v1/192px.svg",
+  "params": []
+}
